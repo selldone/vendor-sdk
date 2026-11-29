@@ -939,6 +939,35 @@ export class VAPI {
     return `${this.selldone_vapi_url}/vendors/${vendor_id}/products/${product_id}/ai/spec`;
   }
 
+  POST_MY_VENDOR_AI_PRODUCT_DESCRIPTION(
+    vendor_id: string | number,
+    product_id: string | number,
+  ) {
+    return `${this.selldone_vapi_url}/vendors/${vendor_id}/products/${product_id}/ai/description`;
+  }
+
+  POST_MY_VENDOR_AI_REMOVE_BACKGROUND_PRODUCT_MAIN_IMAGE(
+    vendor_id: string | number,
+    product_id: string | number,
+  ) {
+    return `${this.selldone_vapi_url}/vendors/${vendor_id}/products/${product_id}/ai/remove-background`;
+  }
+
+  POST_MY_VENDOR_AI_REMOVE_BACKGROUND_PRODUCT_IMAGES(
+    vendor_id: string | number,
+    product_id: string | number,
+    image_id: string | number,
+  ) {
+    return `${this.selldone_vapi_url}/vendors/${vendor_id}/products/${product_id}/images/${image_id}/ai/remove-background`;
+  }
+
+  POST_MY_VENDOR_AI_REPLACE_BACKGROUND_PRODUCT_MAIN_IMAGE(
+    vendor_id: string | number,
+    product_id: string | number,
+  ) {
+    return `${this.selldone_vapi_url}/vendors/${vendor_id}/products/${product_id}/ai/replace-background`;
+  }
+
   //―――――――――――――――――――――― Shippings ――――――――――――――――――――
   GET_MY_VENDOR_SHIPPING_SERVICES(vendor_id: string | number) {
     return `${this.selldone_vapi_url}/vendors/${vendor_id}/shipping-services`;
