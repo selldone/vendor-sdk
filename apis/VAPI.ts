@@ -159,6 +159,10 @@ export class VAPI {
     return `${this.selldone_vapi_url}/vendors/${vendor_id}/payments`;
   }
 
+  GET_MY_VENDOR_PAYMENT_STATEMENT(vendor_id: string | number) {
+    return `${this.selldone_vapi_url}/vendors/${vendor_id}/payments/statement`;
+  }
+
   POST_MY_VENDOR_PAYMENT_VERIFY(
     vendor_id: string | number,
     payment_id: string | number,
