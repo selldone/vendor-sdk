@@ -108,6 +108,14 @@ export class VAPI {
     return `${this.selldone_vapi_url}/vendors/${vendor_id}/orders/${vendor_order_id}/delivery-returned`;
   }
 
+  POST_UPDATE_MY_VENDOR_ORDER_RETURN_REQUEST_STATE(
+    vendor_id: string | number,
+    vendor_order_id: string | number,
+    item_id: string | number,
+  ) {
+    return `${this.selldone_vapi_url}/vendors/${vendor_id}/orders/${vendor_order_id}/return/${item_id}/state`;
+  }
+
   PUT_REJECT_MY_VENDOR_ORDER(
     vendor_id: string | number,
     vendor_order_id: string | number,
